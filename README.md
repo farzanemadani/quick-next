@@ -20,6 +20,23 @@ bun install
 bun run dev
 ```
 
+`bun install` automatically initializes Husky via the `prepare` script. If you initialize a new Git repository manually, run the following to activate the hooks:
+
+```bash
+git init
+bun install
+```
+
+If hooks are still not running, initialize Husky explicitly:
+
+```bash
+bunx husky
+
+# Verify hooks path is set
+git config core.hooksPath
+# Expected output: .husky
+```
+
 ## Scripts
 
 ```bash
